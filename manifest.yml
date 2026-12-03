@@ -9,21 +9,21 @@ version_lines:
 dependency_deprecation_dates:
 dependencies:
 - name: nginx
-  version: 1.30.7
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.30.7_linux_x64_cflinuxfs4_d4043e47.tgz
-  sha256: d4043e476c63f4fe457eec5a1252f638f3220818b9d4777b9396598260263b3b
+  version: 1.30.8
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.30.8_linux_x64_cflinuxfs4_97cb245a.tgz
+  sha256: 97cb245a2f3d059f229aa7522aff6a7044ffc4586a68fcce51e714e57817d78c
   cf_stacks:
   - cflinuxfs4
-  source: http://nginx.org/download/nginx-1.30.7.tar.gz
-  source_sha256: 2565b5c837050e958f70fb0f73c48e2bca4542ad349fd356f46fb0c72610bc6e
+  source: http://nginx.org/download/nginx-1.30.8.tar.gz
+  source_sha256: f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1
 - name: nginx
-  version: 1.30.7
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.30.7_linux_x64_cflinuxfs5_0124a555.tgz
-  sha256: 0124a55524230601ec7ef174925bad0ae49471dfe900639501354c992be56a30
+  version: 1.30.8
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.30.8_linux_x64_cflinuxfs5_1c4f8fd1.tgz
+  sha256: 1c4f8fd1988ed23d4d264284f5de7fa94b1e9a2832ae5c16ed740775c572e3b2
   cf_stacks:
   - cflinuxfs5
-  source: http://nginx.org/download/nginx-1.30.7.tar.gz
-  source_sha256: 2565b5c837050e958f70fb0f73c48e2bca4542ad349fd356f46fb0c72610bc6e
+  source: http://nginx.org/download/nginx-1.30.8.tar.gz
+  source_sha256: f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1
 - name: nginx
   version: 1.31.9
   uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.31.9_linux_x64_cflinuxfs4_c61fc191.tgz
