@@ -41,38 +41,6 @@ dependencies:
   source: http://nginx.org/download/nginx-1.31.9.tar.gz
   source_sha256: a11c5eeee2e257f4478f0e649f84b0040787d277d2d3e5233952aa6b6dcb80ad
 - name: openresty
-  version: 1.27.1.2
-  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.27.1.2_linux_x64_cflinuxfs4_a8f1591d.tgz
-  sha256: a8f1591d018a68d9f82198c14581dcfb4630dc99e461f760f460707e2a75624e
-  cf_stacks:
-  - cflinuxfs4
-  source: http://openresty.org/download/openresty-1.27.1.2.tar.gz
-  source_sha256: 74f076f7e364b2a99a6c5f9bb531c27610c78985abe956b442b192a2295f7548
-- name: openresty
-  version: 1.27.1.2
-  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.27.1.2_linux_x64_cflinuxfs5_5d9a9c3b.tgz
-  sha256: 5d9a9c3b4e3adf048250b2e5716910ea23ff18a5344470fc9dff91f5fdbcaf9c
-  cf_stacks:
-  - cflinuxfs5
-  source: http://openresty.org/download/openresty-1.27.1.2.tar.gz
-  source_sha256: 74f076f7e364b2a99a6c5f9bb531c27610c78985abe956b442b192a2295f7548
-- name: openresty
-  version: 1.29.2.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.29.2.5_linux_x64_cflinuxfs4_94f9e62e.tgz
-  sha256: 94f9e62ecf96124676f641a88a24c5338de1d97c8a13f2cd4bd786a0f58f14ad
-  cf_stacks:
-  - cflinuxfs4
-  source: http://openresty.org/download/openresty-1.29.2.5.tar.gz
-  source_sha256: 3195e665c97023419051dc51d195e9f774a3d00ed6e7cd8a3751c4722ea0a8c1
-- name: openresty
-  version: 1.29.2.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.29.2.5_linux_x64_cflinuxfs5_aaa9ea2b.tgz
-  sha256: aaa9ea2b2fd50f8c709c55aed02f352bb724519907fc5d4960e64bee3c70a381
-  cf_stacks:
-  - cflinuxfs5
-  source: http://openresty.org/download/openresty-1.29.2.5.tar.gz
-  source_sha256: 3195e665c97023419051dc51d195e9f774a3d00ed6e7cd8a3751c4722ea0a8c1
-- name: openresty
   version: 1.31.9.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.31.9.1_linux_x64_cflinuxfs4_e4e595d8.tgz
   sha256: e4e595d867e91e51130dbccb76599adc3bededd5c257603dc2df278a314eaf93
