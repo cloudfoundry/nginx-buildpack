@@ -72,6 +72,22 @@ dependencies:
   - cflinuxfs5
   source: http://openresty.org/download/openresty-1.29.2.5.tar.gz
   source_sha256: 3195e665c97023419051dc51d195e9f774a3d00ed6e7cd8a3751c4722ea0a8c1
+- name: openresty
+  version: 1.31.9.1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.31.9.1_linux_x64_cflinuxfs4_e4e595d8.tgz
+  sha256: e4e595d867e91e51130dbccb76599adc3bededd5c257603dc2df278a314eaf93
+  cf_stacks:
+  - cflinuxfs4
+  source: http://openresty.org/download/openresty-1.31.9.1.tar.gz
+  source_sha256: 71d49935bdc186dafc1f4b0a8ba44dba1bf4abc8ca52d4621f2039ec8fdcc95f
+- name: openresty
+  version: 1.31.9.1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.31.9.1_linux_x64_cflinuxfs5_2ea1f743.tgz
+  sha256: 2ea1f743c7c2be27bddc8e4d235da06f260863546f94663e0d96dfd811f14120
+  cf_stacks:
+  - cflinuxfs5
+  source: http://openresty.org/download/openresty-1.31.9.1.tar.gz
+  source_sha256: 71d49935bdc186dafc1f4b0a8ba44dba1bf4abc8ca52d4621f2039ec8fdcc95f
 pre_package: scripts/build.sh
 include_files:
 - CHANGELOG
