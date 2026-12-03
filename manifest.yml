@@ -25,21 +25,21 @@ dependencies:
   source: http://nginx.org/download/nginx-1.30.8.tar.gz
   source_sha256: f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1
 - name: nginx
-  version: 1.31.9
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.31.9_linux_x64_cflinuxfs4_c61fc191.tgz
-  sha256: c61fc19103567c29f77622467195bc0119754d9c952fe20602f584c32076a26b
+  version: 1.31.10
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.31.10_linux_x64_cflinuxfs4_a628f5fe.tgz
+  sha256: a628f5fe923dd744cc6343c6f84cb362b83b42b2012501cab81cb375abb89b9e
   cf_stacks:
   - cflinuxfs4
-  source: http://nginx.org/download/nginx-1.31.9.tar.gz
-  source_sha256: a11c5eeee2e257f4478f0e649f84b0040787d277d2d3e5233952aa6b6dcb80ad
+  source: http://nginx.org/download/nginx-1.31.10.tar.gz
+  source_sha256: a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
 - name: nginx
-  version: 1.31.9
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.31.9_linux_x64_cflinuxfs5_fed4b292.tgz
-  sha256: fed4b292a54e2d5213c656fb3bc031ef25cd90d0dfceb5cbd9591eb2926be60f
+  version: 1.31.10
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.31.10_linux_x64_cflinuxfs5_0fecbf91.tgz
+  sha256: 0fecbf91f58e6bfd65611b27f02a5e33f6cae8afdb60e4778428547a5b90f119
   cf_stacks:
   - cflinuxfs5
-  source: http://nginx.org/download/nginx-1.31.9.tar.gz
-  source_sha256: a11c5eeee2e257f4478f0e649f84b0040787d277d2d3e5233952aa6b6dcb80ad
+  source: http://nginx.org/download/nginx-1.31.10.tar.gz
+  source_sha256: a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
 - name: openresty
   version: 1.31.9.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.31.9.1_linux_x64_cflinuxfs4_e4e595d8.tgz
