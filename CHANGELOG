@@ -1,3 +1,9 @@
+v1.2.43 Dec 4, 2026
+=====================
+* Add nginx 1.30.8, remove nginx 1.30.7 for stacks cflinuxfs4, cflinuxfs5
+* Add nginx 1.31.10, remove nginx 1.31.9 for stacks cflinuxfs4, cflinuxfs5
+* Add openresty 1.31.9.1, remove openresty 1.27.1.2 and 1.29.2.5 for stacks cflinuxfs4, cflinuxfs5
+
 v1.2.42 Nov 19, 2026
 =====================
 * Add nginx 1.30.7, remove nginx 1.30.6 for stacks cflinuxfs4, cflinuxfs5
